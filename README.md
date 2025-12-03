@@ -1,3 +1,7 @@
+# Archived
+
+I migrated my setup to https://github.com/mampfes/ha_bayernluefter
+
 # Example Deployment
 
 ```
